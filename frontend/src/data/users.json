@@ -1,0 +1,78 @@
+[
+  {
+    "id": "admin_001",
+    "name": "Rajesh Kumar",
+    "email": "rajesh.kumar@talwarbank.com",
+    "password": "admin123",
+    "phone": "+91-9876543210",
+    "role": "Admin",
+    "status": "Active",
+    "createdAt": "2024-01-15",
+    "department": "Administration",
+    "avatar": "RK"
+  },
+  {
+    "id": "admin_002",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@talwarbank.com",
+    "password": "admin123",
+    "phone": "+91-9876543211",
+    "role": "Admin",
+    "status": "Active",
+    "createdAt": "2024-02-10",
+    "department": "Administration",
+    "avatar": "PS"
+  },
+  {
+    "id": "manager_001",
+    "name": "Vikram Singh",
+    "email": "vikram.singh@talwarbank.com",
+    "password": "manager123",
+    "phone": "+91-9876543212",
+    "role": "Manager",
+    "status": "Active",
+    "createdAt": "2024-03-20",
+    "department": "Operations",
+    "branchId": "branch_001",
+    "avatar": "VS"
+  },
+  {
+    "id": "manager_002",
+    "name": "Anjali Gupta",
+    "email": "anjali.gupta@talwarbank.com",
+    "password": "manager123",
+    "phone": "+91-9876543213",
+    "role": "Manager",
+    "status": "Active",
+    "createdAt": "2024-03-21",
+    "department": "Operations",
+    "branchId": "branch_002",
+    "avatar": "AG"
+  },
+  {
+    "id": "manager_003",
+    "name": "Arjun Patel",
+    "email": "arjun.patel@talwarbank.com",
+    "password": "manager123",
+    "phone": "+91-9876543214",
+    "role": "Manager",
+    "status": "Active",
+    "createdAt": "2024-03-22",
+    "department": "Operations",
+    "branchId": "branch_003",
+    "avatar": "AP"
+  },
+  {
+    "id": "manager_004",
+    "name": "Neha Desai",
+    "email": "neha.desai@talwarbank.com",
+    "password": "manager123",
+    "phone": "+91-9876543215",
+    "role": "Manager",
+    "status": "Active",
+    "createdAt": "2024-03-23",
+    "department": "Operations",
+    "branchId": "branch_004",
+    "avatar": "ND"
+  }
+]

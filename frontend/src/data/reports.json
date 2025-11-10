@@ -1,0 +1,147 @@
+[
+  {
+    "id": "rpt_001",
+    "type": "Daily Activity",
+    "startDate": "2025-10-29",
+    "endDate": "2025-10-29",
+    "generatedOn": "2025-10-29",
+    "generatedBy": "admin_001",
+    "summary": "Daily Activity Report - 15 transactions processed, ₹2,45,500 total volume",
+    "managerId": "manager_001",
+    "branchId": "branch_001",
+    "status": "Completed",
+    "metrics": {
+      "totalTransactions": 15,
+      "totalAmount": 245500,
+      "activeAccounts": 245,
+      "newAccounts": 3
+    }
+  },
+  {
+    "id": "rpt_002",
+    "type": "Weekly Summary",
+    "startDate": "2025-10-23",
+    "endDate": "2025-10-29",
+    "generatedOn": "2025-10-29",
+    "generatedBy": "admin_001",
+    "summary": "Weekly Summary - 87 transactions, ₹15,25,000 total volume, 12 new customers",
+    "managerId": "manager_001",
+    "branchId": "branch_001",
+    "status": "Completed",
+    "metrics": {
+      "totalTransactions": 87,
+      "totalAmount": 1525000,
+      "activeAccounts": 245,
+      "newAccounts": 12
+    }
+  },
+  {
+    "id": "rpt_003",
+    "type": "Monthly Performance",
+    "startDate": "2025-10-01",
+    "endDate": "2025-10-31",
+    "generatedOn": "2025-10-29",
+    "generatedBy": "admin_001",
+    "summary": "October Performance - 320 transactions, ₹58,75,000 volume, Revenue ₹2,50,00,000",
+    "managerId": "manager_001",
+    "branchId": "branch_001",
+    "status": "Completed",
+    "metrics": {
+      "totalTransactions": 320,
+      "totalAmount": 5875000,
+      "activeAccounts": 245,
+      "newAccounts": 45,
+      "revenue": 2500000
+    }
+  },
+  {
+    "id": "rpt_004",
+    "type": "Customer Analysis",
+    "startDate": "2025-10-01",
+    "endDate": "2025-10-29",
+    "generatedOn": "2025-10-29",
+    "generatedBy": "admin_002",
+    "summary": "Customer Analysis - 1,250 total customers, 89% active rate, ₹12.5L average balance",
+    "managerId": "manager_002",
+    "branchId": "branch_002",
+    "status": "Completed",
+    "metrics": {
+      "totalCustomers": 1250,
+      "activeRate": 89,
+      "averageBalance": 1250000,
+      "churnRate": 2
+    }
+  },
+  {
+    "id": "rpt_005",
+    "type": "Branch Comparison",
+    "startDate": "2025-10-01",
+    "endDate": "2025-10-29",
+    "generatedOn": "2025-10-29",
+    "generatedBy": "admin_001",
+    "summary": "Branch Comparison - 4 branches operational, Total revenue ₹10.55Cr, 5,000 total customers",
+    "managerId": null,
+    "branchId": null,
+    "status": "Completed",
+    "metrics": {
+      "totalBranches": 4,
+      "totalRevenue": 105500000,
+      "totalCustomers": 5000,
+      "totalEmployees": 185
+    }
+  },
+  {
+    "id": "rpt_006",
+    "type": "Loan Portfolio",
+    "startDate": "2025-10-01",
+    "endDate": "2025-10-29",
+    "generatedOn": "2025-10-28",
+    "generatedBy": "admin_001",
+    "summary": "Loan Portfolio - ₹45.5Cr outstanding, 8.2% growth, 0.5% default rate",
+    "managerId": "manager_003",
+    "branchId": "branch_003",
+    "status": "Completed",
+    "metrics": {
+      "totalLoans": 856,
+      "outstandingAmount": 455000000,
+      "growth": 8.2,
+      "defaultRate": 0.5
+    }
+  },
+  {
+    "id": "rpt_007",
+    "type": "Deposit Analysis",
+    "startDate": "2025-10-01",
+    "endDate": "2025-10-29",
+    "generatedOn": "2025-10-28",
+    "generatedBy": "admin_002",
+    "summary": "Deposit Analysis - ₹125.3Cr deposits, 6.8% increase, Average term 2.5 years",
+    "managerId": "manager_004",
+    "branchId": "branch_004",
+    "status": "Completed",
+    "metrics": {
+      "totalDeposits": 1235000000,
+      "growth": 6.8,
+      "averageTerm": 2.5,
+      "activeDeposits": 2340
+    }
+  },
+  {
+    "id": "rpt_008",
+    "type": "Daily Activity",
+    "startDate": "2025-10-28",
+    "endDate": "2025-10-28",
+    "generatedOn": "2025-10-28",
+    "generatedBy": "admin_001",
+    "summary": "Daily Activity Report - 18 transactions, ₹2,85,750 volume",
+    "managerId": "manager_002",
+    "branchId": "branch_002",
+    "status": "Completed",
+    "metrics": {
+      "totalTransactions": 18,
+      "totalAmount": 285750,
+      "activeAccounts": 250,
+      "newAccounts": 2
+    }
+  }
+]

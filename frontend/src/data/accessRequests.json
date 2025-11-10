@@ -1,0 +1,55 @@
+[
+  {
+    "id": "req_001",
+    "userId": "manager_001",
+    "userName": "Vikram Singh",
+    "email": "vikram.singh@talwarbank.com",
+    "role": "Manager",
+    "requestType": "Account Access",
+    "status": "Pending",
+    "reason": "Need access to new branch records",
+    "createdAt": "2025-10-28",
+    "submittedAt": "2025-10-28T10:30:00Z"
+  },
+  {
+    "id": "req_002",
+    "userId": "manager_002",
+    "userName": "Anjali Gupta",
+    "email": "anjali.gupta@talwarbank.com",
+    "role": "Manager",
+    "requestType": "Report Generation",
+    "status": "Pending",
+    "reason": "Request access to advanced reporting features",
+    "createdAt": "2025-10-28",
+    "submittedAt": "2025-10-28T14:15:00Z"
+  },
+  {
+    "id": "req_003",
+    "userId": "manager_003",
+    "userName": "Arjun Patel",
+    "email": "arjun.patel@talwarbank.com",
+    "role": "Manager",
+    "requestType": "Data Export",
+    "status": "Approved",
+    "reason": "Need to export customer data for analysis",
+    "createdAt": "2025-10-27",
+    "submittedAt": "2025-10-27T09:00:00Z",
+    "approvedBy": "admin_001",
+    "approvedAt": "2025-10-28T11:30:00Z"
+  },
+  {
+    "id": "req_004",
+    "userId": "manager_004",
+    "userName": "Neha Desai",
+    "email": "neha.desai@talwarbank.com",
+    "role": "Manager",
+    "requestType": "System Admin",
+    "status": "Rejected",
+    "reason": "Request for admin-level access",
+    "createdAt": "2025-10-26",
+    "submittedAt": "2025-10-26T16:45:00Z",
+    "rejectedBy": "admin_001",
+    "rejectedAt": "2025-10-27T10:00:00Z",
+    "rejectionReason": "Manager role does not require admin access"
+  }
+]

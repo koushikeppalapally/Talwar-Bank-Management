@@ -1,0 +1,122 @@
+[
+  {
+    "id": "svc_001",
+    "name": "Savings Account",
+    "type": "Account",
+    "description": "Basic savings account with competitive interest rates",
+    "status": "Active",
+    "minBalance": "500",
+    "interestRate": "4.5",
+    "monthlyFee": "0",
+    "taskCount": 245,
+    "createdAt": "2024-01-10"
+  },
+  {
+    "id": "svc_002",
+    "name": "Current Account",
+    "type": "Account",
+    "description": "Business current account with unlimited transactions",
+    "status": "Active",
+    "minBalance": "5000",
+    "interestRate": "0",
+    "monthlyFee": "500",
+    "taskCount": 183,
+    "createdAt": "2024-01-15"
+  },
+  {
+    "id": "svc_003",
+    "name": "Personal Loan",
+    "type": "Loan",
+    "description": "Quick personal loan up to ₹5,00,000",
+    "status": "Active",
+    "minBalance": "0",
+    "interestRate": "12.5",
+    "monthlyFee": "0",
+    "taskCount": 156,
+    "createdAt": "2024-02-01"
+  },
+  {
+    "id": "svc_004",
+    "name": "Home Loan",
+    "type": "Loan",
+    "description": "Home loan with flexible repayment options",
+    "status": "Active",
+    "minBalance": "0",
+    "interestRate": "8.5",
+    "monthlyFee": "0",
+    "taskCount": 89,
+    "createdAt": "2024-02-10"
+  },
+  {
+    "id": "svc_005",
+    "name": "Fixed Deposit",
+    "type": "Deposit",
+    "description": "Safe investment with guaranteed returns",
+    "status": "Active",
+    "minBalance": "1000",
+    "interestRate": "6.5",
+    "monthlyFee": "0",
+    "taskCount": 112,
+    "createdAt": "2024-02-20"
+  },
+  {
+    "id": "svc_006",
+    "name": "Credit Card",
+    "type": "Card",
+    "description": "Premium credit card with rewards program",
+    "status": "Active",
+    "minBalance": "0",
+    "interestRate": "18.0",
+    "monthlyFee": "500",
+    "taskCount": 267,
+    "createdAt": "2024-03-01"
+  },
+  {
+    "id": "svc_007",
+    "name": "Debit Card",
+    "type": "Card",
+    "description": "Standard debit card for daily transactions",
+    "status": "Active",
+    "minBalance": "500",
+    "interestRate": "0",
+    "monthlyFee": "0",
+    "taskCount": 420,
+    "createdAt": "2024-03-05"
+  },
+  {
+    "id": "svc_008",
+    "name": "Online Money Transfer",
+    "type": "Transfer",
+    "description": "Fast and secure money transfer service",
+    "status": "Active",
+    "minBalance": "0",
+    "interestRate": "0",
+    "monthlyFee": "0",
+    "taskCount": 1250,
+    "createdAt": "2024-03-10"
+  },
+  {
+    "id": "svc_009",
+    "name": "Investment Portfolio",
+    "type": "Investment",
+    "description": "Mutual fund and stocks investment service",
+    "status": "Active",
+    "minBalance": "5000",
+    "interestRate": "Varies",
+    "monthlyFee": "0",
+    "taskCount": 78,
+    "createdAt": "2024-03-15"
+  },
+  {
+    "id": "svc_010",
+    "name": "Insurance Plans",
+    "type": "Insurance",
+    "description": "Comprehensive insurance coverage options",
+    "status": "Active",
+    "minBalance": "0",
+    "interestRate": "0",
+    "monthlyFee": "Varies",
+    "taskCount": 95,
+    "createdAt": "2024-03-20"
+  }
+]

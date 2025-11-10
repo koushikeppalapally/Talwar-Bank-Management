@@ -1,0 +1,89 @@
+[
+  {
+    "id": "branch_001",
+    "name": "Mumbai Central",
+    "code": "MUM-001",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "123 Marine Drive, Mumbai, 400020",
+    "phone": "+91-2261234567",
+    "email": "mumbai.central@talwarbank.com",
+    "managerId": "manager_001",
+    "managerName": "Vikram Singh",
+    "employees": 45,
+    "status": "Active",
+    "revenue": "₹2,50,00,000",
+    "established": "2015-06-15",
+    "customers": 1250,
+    "branches": [
+      { "name": "Mumbai Central", "status": "Active" },
+      { "name": "Bandra Branch", "status": "Active" },
+      { "name": "Worli Branch", "status": "Active" }
+    ]
+  },
+  {
+    "id": "branch_002",
+    "name": "Delhi Metro",
+    "code": "DEL-001",
+    "city": "Delhi",
+    "state": "Delhi",
+    "address": "456 Connaught Place, New Delhi, 110001",
+    "phone": "+91-1125234567",
+    "email": "delhi.metro@talwarbank.com",
+    "managerId": "manager_002",
+    "managerName": "Anjali Gupta",
+    "employees": 52,
+    "status": "Active",
+    "revenue": "₹3,10,00,000",
+    "established": "2016-03-10",
+    "customers": 1450,
+    "branches": [
+      { "name": "Delhi Metro", "status": "Active" },
+      { "name": "Dwarka Branch", "status": "Active" },
+      { "name": "Noida Branch", "status": "Active" }
+    ]
+  },
+  {
+    "id": "branch_003",
+    "name": "Bangalore Tech Park",
+    "code": "BNG-001",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "address": "789 Tech Park, Bangalore, 560001",
+    "phone": "+91-8061234567",
+    "email": "bangalore.tech@talwarbank.com",
+    "managerId": "manager_003",
+    "managerName": "Arjun Patel",
+    "employees": 48,
+    "status": "Active",
+    "revenue": "₹2,80,00,000",
+    "established": "2017-08-22",
+    "customers": 1320,
+    "branches": [
+      { "name": "Bangalore Tech Park", "status": "Active" },
+      { "name": "Whitefield Branch", "status": "Active" },
+      { "name": "Koramangala Branch", "status": "Active" }
+    ]
+  },
+  {
+    "id": "branch_004",
+    "name": "Hyderabad Finance",
+    "code": "HYD-001",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "address": "321 Financial District, Hyderabad, 500032",
+    "phone": "+91-4021234567",
+    "email": "hyderabad.finance@talwarbank.com",
+    "managerId": "manager_004",
+    "managerName": "Neha Desai",
+    "employees": 40,
+    "status": "Active",
+    "revenue": "₹2,15,00,000",
+    "established": "2018-05-18",
+    "customers": 980,
+    "branches": [
+      { "name": "Hyderabad Finance", "status": "Active" },
+      { "name": "Hitech City Branch", "status": "Active" }
+    ]
+  }
+]
